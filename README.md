@@ -24,7 +24,7 @@ Uninstall any time: **Settings → Apps → Topknot → Uninstall**. Windows' ow
 ## Good to know
 - **Windows 10 and 11, 64-bit.** No Mac or Windows 7/8 version.
 - **Private:** no account and no tracking. Your clipboard, files and focus history stay on your PC.
-  It fetches two things from the internet: the weather, if you pick a city, and song lyrics. For lyrics it sends the details
+  It fetches three things from the internet: the weather, if you pick a city, song lyrics, and once a day the number of the newest version from GitHub (you can switch that off). For lyrics it sends the details
   of the song that is playing to LRCLIB. Turn off Live lyrics in Settings and nothing is sent.
 - **AI tools:** Claude Code, Codex and Cursor are only touched when you press Connect.
   Topknot backs up their settings first, and Disconnect puts everything back. Needs Node.js.
